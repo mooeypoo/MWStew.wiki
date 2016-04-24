@@ -8,6 +8,10 @@ You can add hooks by looking at https://www.mediawiki.org/wiki/Manual:Hooks
 
 MWStew uses twig templates to add hook methods to the Hooks.php file and connect them in extension.json. 
 
+The easiest way to add hooks is to look at https://www.mediawiki.org/wiki/Manual:Hooks and then go over the hook's documentation page. The documentation page contains the hook's description and, most of the time, the hook's method definition with parameter names.
+
+**PLEASE NOTE** that hooks that have `::` in their name _are documented wrong in MediaWiki.org_ and have the wrong method name! Please use the conversion method above when writing their 'onHookName' method name.
+
 ## Adding a new Hook
 
 For each hook, you need to add:
@@ -63,6 +67,7 @@ For example, the hook <code>EditPage::attemptSave</code>:
 
 # Important notes
 
+* Do not add hooks that are marked as "Deprecated"
 * Please make sure that the hook content is indented 1 tab.
 * Add @see [url for the hook definition in mediawiki.org] in the documentation
 * Make sure all parameters are properly documented with their types and definitions
