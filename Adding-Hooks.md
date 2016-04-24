@@ -27,23 +27,23 @@ To add a new category:
 For example, adding a category "**New hooks**":
 
 In <code>includes/data/hooks.json</code>:
-`
+```
 {
 	[...]
 	"new-hooks": {
 	}
 }
-`
+```
 
 In <code>i18n/en.json</code>:
-`
+```
 	"form-section-hooks-new-hooks": "New hooks",
-`
+```
 
 In <code>i18n/qqq.json</code>:
-`
+```
 	"form-section-hooks-new-hooks": "Title for the section containing hooks for new hooks category.",
-`
+```
 
 ## Hooks with <code>::</code> in their names
 
@@ -78,7 +78,7 @@ The `AlternateEdit` hook is in `edit-page` category.
 Go to the hook's definition page https://www.mediawiki.org/wiki/Manual:Hooks/AlternateEdit
 
 In `includes/data/hooks.json`:
-`
+```
 {
 	"edit-page": {
 		[...],
@@ -86,10 +86,10 @@ In `includes/data/hooks.json`:
 	}
 	[...]
 }
-`
+```
 
 Add a new file `includes/twig/templates/_hooks/AlternateEdit.php.twig` with the content:
-`
+```
 	/**
 	 * This hook gets called at the beginning of &action=edit,
 	 * before any user permissions are checked or any edit
@@ -106,7 +106,7 @@ Add a new file `includes/twig/templates/_hooks/AlternateEdit.php.twig` with the 
 	public static function onAlternateEdit( $editpage ) {
 		/* Your code here */
 	}
-`
+```
 
 ## Example #2: Adding the hook "`EditPage::showEditForm:fields`"
 
@@ -115,7 +115,7 @@ The `AlternateEdit` hook is in `edit-page` category.
 Go to the hook's definition page https://www.mediawiki.org/wiki/Manual:Hooks/EditPage::showEditForm:fields
 
 In `includes/data/hooks.json`:
-`
+```
 {
 	"edit-page": {
 		[...],
@@ -123,10 +123,10 @@ In `includes/data/hooks.json`:
 	}
 	[...]
 }
-`
+```
 
 Add a new file `includes/twig/templates/_hooks/EditPage::showEditForm:fields.php.twig` with the content (**NOTICE** that you will need to adjust the method name inside the file!)
-`
+```
 	/**
 	 * This hook is called before edit box and the toolbar are published.
 	 *
@@ -139,4 +139,4 @@ Add a new file `includes/twig/templates/_hooks/EditPage::showEditForm:fields.php
 	public static function onEditPageShowEditFormFields( EditPage $editpage, OutputPage $output ) {
 		/* Your code here */
 	}
-`
+```
