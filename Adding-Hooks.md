@@ -64,7 +64,7 @@ For example, the hook <code>EditPage::attemptSave</code>:
 # Important notes
 
 * Please make sure that the hook content is indented 1 tab.
-* Add @see <url for the hook definition in mediawiki.org> in the documentation
+* Add @see [url for the hook definition in mediawiki.org] in the documentation
 * Make sure all parameters are properly documented with their types and definitions
 * Add `/* Your code here */` in the body of the method
 
