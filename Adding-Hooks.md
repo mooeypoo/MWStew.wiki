@@ -10,7 +10,7 @@ MWStew uses twig templates to add hook methods to the Hooks.php file and connect
 
 The easiest way to add hooks is to look at https://www.mediawiki.org/wiki/Manual:Hooks and then go over the hook's documentation page. The documentation page contains the hook's description and, most of the time, the hook's method definition with parameter names.
 
-**PLEASE NOTE** that hooks that have `::` in their name _are documented wrong in MediaWiki.org_ and have the wrong method name! Please use the conversion method above when writing their 'onHookName' method name.
+**PLEASE NOTE** that hooks that have `::` in their name _are documented wrong in MediaWiki.org_ and have the wrong method name! Please use the conversion method below (see the section about hooks with '::' in their name) when writing their 'onHookName' method name.
 
 ## Adding a new Hook
 
